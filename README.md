@@ -43,23 +43,23 @@ The same job title can mean quite different work in different companies.
 ## Skill match: how well does my profile fit?
 
 For each posting, the match is the share of its skills that a profile has. With my current skills
-(Python, SQL, Excel, Power BI, pandas, NumPy, scikit-learn, matplotlib, Git, Docker, SQLite):
+(Python, SQL, Excel, Power BI, Tableau, pandas, NumPy, scikit-learn, matplotlib, Git, Docker, SQLite):
 
 | Role | Postings where I have at least half of the skills |
 |------|-----------------------------------------|
-| Data Analyst | 48% |
-| Business Analyst | 43% |
-| Data Scientist | 37% |
-| Machine Learning Engineer | 22% |
-| Data Engineer | 12% |
-| Software Engineer | 12% |
+| Data Analyst | 57% |
+| Business Analyst | 54% |
+| Data Scientist | 43% |
+| Machine Learning Engineer | 23% |
+| Data Engineer | 15% |
+| Software Engineer | 13% |
 
 ![My match](assets/my_match.png)
 
 **Next skill to learn** (largest gain in matching postings):
-- Data Analyst: **Tableau** (+9.4 points), then R
+- Data Analyst: **R** (+5.6 points)
 - Data Scientist: **R** (+9.6 points), then AWS
-- Data Engineer: **Azure** (+9.1 points), then AWS and Spark
+- Data Engineer: **Azure** (+9.6 points), then AWS and Spark
 
 You can change `MY_SKILLS` in the notebook to test your own profile.
 
